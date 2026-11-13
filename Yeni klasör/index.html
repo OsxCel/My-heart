@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>öyle bişey 🤍🤍</title>
+    <link rel="icon" type="image/jpg" href="Kalp.jpg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main>
+
+        <div class="burst-layer" id="burstLayer" aria-hidden="true"></div>
+        <div class="falling-hearts" id="fallingHearts" aria-hidden="true"></div>
+
+        <section class="screen welcome-screen active" id="welcomeScreen">
+
+            <div class="floating-hearts" aria-hidden="true">
+                <span>♡</span>
+                <span>✦</span>
+                <span>♡</span>
+                <span>✧</span>
+                <span>♥</span>
+            </div>
+
+            <div class="welcome-content">
+
+                <p class="eyebrow">Bi senin için yaptım</p>
+
+                <h1>
+                    Sana bişi dicem assağı bak
+                    <br>
+                    bi şey diyecem sana♡
+                </h1>
+
+                <p class="description">
+                    Belki küçük bir sürpriz,
+                    belki de uzun zamandır anlatmak
+                    istediğim birkaç güzel kelime.
+                </p>
+
+                <button class="primary-button" id="startButton" type="button">
+                    Merak ettim ♡
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section class="screen letter-screen"
+                 id="letterScreen"
+                 aria-hidden="true">
+
+            <div class="letter-content">
+
+                <p class="eyebrow">bir mesaj bıraktım sana</p>
+
+                <h2>Bir mektup sence içinde ne var açmak istermisin?</h2>
+
+                <div class="heart-stage" id="heartStage">
+
+                    <div class="particle-heart" id="particleHeart"></div>
+
+                    <button class="heart-button"
+                            id="heartButton"
+                            type="button"
+                            aria-label="Kalbe tıkla">
+
+                        <span class="heart-symbol">♥</span>
+
+                    </button>
+
+                </div>
+
+                <p class="description heart-hint"
+                   id="heartHint"
+                   role="status"
+                   aria-live="polite">
+                    Kalbe tıklasana biiiiii ♡
+                </p>
+
+
+                <article class="letter-card" id="letterCard" hidden>
+
+                    <p class="eyebrow">içimden geldi bu sana özel olarak 😊</p>
+
+                    <h3>Sana Bir Şey Diyecem he</h3>
+
+                    <p id="typedMessage"></p>
+
+                    <button class="primary-button"
+                            id="nextButton"
+                            type="button"
+                            hidden>
+                        Bir şey daha var leyn gitme hemen ♡
+                    </button>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <section class="screen final-screen"
+                 id="finalScreen"
+                 hidden
+                 aria-hidden="true">
+
+            <div class="final-content">
+
+                <div class="final-heart">♥</div>
+
+                <p class="eyebrow">Bişey diyecem bak bak</p>
+
+                <h2>
+                    Benimle bişeyler konuşmak istermisin? ♡
+                </h2>
+
+                <p class="description">
+                    Cevabını merak ettim leyn.
+                </p>
+
+                <div class="answer-buttons">
+
+                    <button class="primary-button" id="yesButton" type="button">
+                        Ben de isterim tabeeee ♡
+                    </button>
+
+                    <button class="secondary-button" id="maybeButton" type="button">
+                        Üzüldümm ☹️
+                    </button>
+
+                </div>
+
+                <p class="answer-message"
+                   id="answerMessage"
+                   role="status"
+                   aria-live="polite"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>
